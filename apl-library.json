@@ -1,0 +1,20 @@
+{
+  "name": "anonfile_uploader",
+  "package": "anonfile_uploader",
+  "version": "1.0.0",
+  "title": "مكتبة anonfile_uploader — مكتبة anonfile للغة APL للغة APL",
+  "description": "مكتبة anonfile للغة APL. كلمات عربية للغة APL تلف حزمة anonfile.",
+  "entry": "anonfile_uploader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "anonfile_uploader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "anonfile_uploader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-anonfile_uploader"
+}
