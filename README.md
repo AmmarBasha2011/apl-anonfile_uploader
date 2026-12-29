@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة anonfile_uploader للغة APL
 
 مكتبة anonfile للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `anonfile`.
